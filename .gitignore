@@ -1,0 +1,64 @@
+# Build outputs
+build/
+Debug/
+Release/
+cmake-build-*/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.map
+*.bin
+*.hex
+*.list
+*.a
+*.so
+*.dll
+*.exe
+
+# Generated / local tool files
+mx.scratch
+.cache/
+.cmake/
+compile_commands.json
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# IDE and OS caches
+.settings/
+.metadata/
+*.launch
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.vscode/.browse.c_cpp.db*
+.vscode/ipch/
+
+# Raw/private experiment data and course materials
+logs/
+raw_data/
+captures/
+documents/
+*.log
+*.sr
+*.sal
+*.csv
+*.xlsx
+*.xls
+*.doc
+*.docx
+*.pdf
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.mov
+*.avi
+
+# Local assistant/workspace files
+.claude/
+CLAUDE.md
